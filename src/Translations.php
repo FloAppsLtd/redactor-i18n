@@ -95,6 +95,9 @@ class Translations implements ProvidesTranslations
                 'fullscreen' => [
                     'fullscreen' => 'Koko näyttö',
                 ],
+                'mergetag' => [
+                    'title' => 'Yhdistämistunniste',
+                ],
                 'buttons' => [
                     'edit' => 'Muokkaa',
                     'add' => 'Lisää',
@@ -354,6 +357,9 @@ class Translations implements ProvidesTranslations
                 ],
                 'fullscreen' => [
                     'fullscreen' => 'Helskärm',
+                ],
+                'mergetag' => [
+                    'title' => 'Kopplingsfält',
                 ],
                 'buttons' => [
                     'cancel' => 'Avbryt',
