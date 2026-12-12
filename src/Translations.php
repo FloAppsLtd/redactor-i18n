@@ -246,6 +246,7 @@ class Translations implements ProvidesTranslations
                 'email' => [
                     'button' => 'Painike',
                     'mobile-view' => 'Mobiilinäkymä',
+                    'preview-dark' => 'Tumma esikatselu',
                     'style-panel' => 'Tyylipaneeli',
                     'spacing' => 'Välistys',
                     'padding' => 'Täyte',
@@ -578,6 +579,7 @@ class Translations implements ProvidesTranslations
                 'email' => [
                     'button' => 'Knapp',
                     'mobile-view' => 'Mobilvy',
+                    'preview-dark' => 'Mörk förhandsvisning',
                     'style-panel' => 'Stilpanel',
                     'spacing' => 'Avstånd',
                     'padding' => 'Innermarginal',
